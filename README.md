@@ -1,6 +1,6 @@
 # They Moved
 
-a clothes shop with a lively window It works on phones and computers.
+A clothes shop with a lively window. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
